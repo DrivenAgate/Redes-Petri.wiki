@@ -1,2 +1,3 @@
 Bienvenido a mi Wiki!!
-![](https://verhentai.top/wp-content/uploads/2021/02/257323.jpg)
+
+![Logo TecNM](https://upload.wikimedia.org/wikipedia/commons/d/d4/Logo-TecNM-2017.png)
