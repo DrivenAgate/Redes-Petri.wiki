@@ -1,1 +1,1 @@
-Welcome to the Redes-Petri wiki!
+Bienvenido a las referencias del proyecto
