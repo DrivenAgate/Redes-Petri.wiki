@@ -1,4 +1,4 @@
-## !Bienvenido a la Wiki sobre Redes Petri¡ 
+## ¡Bienvenido a la Wiki sobre Redes Petri!
 
 ### Por Mario Antonio Martinez Flores
 
