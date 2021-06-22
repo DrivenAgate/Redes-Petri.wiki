@@ -2,4 +2,4 @@
 
 ### Por Mario Antonio Martinez Flores
 
-![Logo TecNM](https://upload.wikimedia.org/wikipedia/commons/d/d4/Logo-TecNM-2017.png)
+![Logo TecNM](https://pinotepa.tecnm.mx/wp-content/uploads/2020/03/LOGO_TECNM_BLANCO.png)
